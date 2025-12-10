@@ -1,4 +1,4 @@
-"""Day 5: Trash Compactor (https://adventofcode.com/2025/day/6)
+"""Day 6: Trash Compactor (https://adventofcode.com/2025/day/6)
 
 Cephalopod math doesn't look that different from normal math. The math worksheet (your puzzle input) consists of a list of problems; each problem has a group of numbers that need to be either added (+) or multiplied (*) together.
 
